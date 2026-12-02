@@ -16,6 +16,9 @@ Cualquier persona que prepara agua caliente en su cocina, muchas veces apurada o
 
 ---
 
+## Descripción
+Lámina de análisis de las interfaces de entrada y salida de un hervidor eléctrico digital: qué hace el usuario, cómo responde el aparato y qué papel cumple el sonido en esa conversación. El problema que aborda es entender cómo un objeto cotidiano comunica su estado sin que haya que mirarlo todo el tiempo.
+
 ## 1. Producto Seleccionado y Contexto de Uso
 * **Objeto:** Hervidor Eléctrico Digital (Modelo Genérico con Control Térmico).
 * **Función Principal:** Ebullición y control térmico programable de agua para consumo doméstico mediante resistencia eléctrica.
