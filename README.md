@@ -6,6 +6,16 @@
 
 ---
 
+## Objetivos
+- Analizar un producto cotidiano (un hervidor eléctrico) como un sistema de **entradas y salidas** de información.
+- Clasificar sus interfaces en físicas, visuales y acústicas, poniendo atención en el rol del **sonido** como retroalimentación.
+- Modelar la secuencia de uso en un **diagrama de flujo** de interacción.
+
+## Público y contexto de uso
+Cualquier persona que prepara agua caliente en su cocina, muchas veces apurada o haciendo otra cosa al mismo tiempo. Por eso importan los avisos que no exigen mirar el aparato: el *bip* de inicio y de fin, y el sonido del agua al hervir.
+
+---
+
 ## 1. Producto Seleccionado y Contexto de Uso
 * **Objeto:** Hervidor Eléctrico Digital (Modelo Genérico con Control Térmico).
 * **Función Principal:** Ebullición y control térmico programable de agua para consumo doméstico mediante resistencia eléctrica.
@@ -63,3 +73,31 @@ El siguiente diagrama modela la secuencia operativa entre las acciones del usuar
     │
     ▼
 [ FIN ]
+```
+
+---
+
+## Lámina de análisis
+![Lámina de análisis del hervidor eléctrico](Gemini_Generated_Image_6x55oi6x55oi6x55.png)
+
+## Proceso
+1. **Observación del objeto en uso:** registro de cada acción del usuario y de cada respuesta del hervidor, desde que se conecta hasta que se sirve el agua.
+2. **Clasificación:** las observaciones se ordenaron en la matriz de entradas y salidas por tipo de interfaz (sección 2).
+3. **Diagrama de flujo:** la secuencia se pasó a un diagrama (sección 3) que muestra en qué momento aparece cada retroalimentación.
+4. **Lámina y página web:** el análisis se diagramó en una lámina y se publicó en GitHub Pages con el mismo estilo retro del portafolio. La página se ajustó después de la primera publicación (historial de commits de septiembre).
+
+## Tecnologías
+- **HTML y CSS** con la tipografía *Press Start 2P* (Google Fonts).
+- Lámina generada como imagen PNG.
+- Publicado con **GitHub Pages**.
+
+## Cómo verlo
+- **En línea:** abre la [página publicada](https://martindonoso2005-cell.github.io/Interfaz-electrodomestico/).
+- **En local:** descarga el repositorio y abre `index.html` con doble clic. No necesita servidor ni instalación.
+
+## Estructura del repositorio
+```text
+├── index.html                                   # Página con el análisis
+├── Gemini_Generated_Image_6x55oi6x55oi6x55.png  # Lámina de análisis
+└── README.md                                    # Esta documentación
+```
